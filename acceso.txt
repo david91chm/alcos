@@ -1,0 +1,4 @@
+user: newgrupoalcos
+pass: pm[o]LpfEycu
+
+link: new.grupoalcos.com/cpanel

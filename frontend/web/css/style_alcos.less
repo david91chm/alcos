@@ -1,0 +1,180 @@
+@naranja:rgb(253, 185, 19);
+@font-face{
+	src:url("../fonts/NunitoSans-Light.ttf");
+	font-family:NunitoSans;
+}
+ body {
+    font-family:NunitoSans;
+    /*font-family:'Roboto', sans-serif;*/
+    line-height:1.2em;
+    font-size:14px;
+    line-height:20px;
+	/*background-color: #717272;*/
+}
+.list-group{
+	.list-group-item:hover{
+		background-color:#ccc;
+		transition-duration: 1s;
+		a{
+			color:#FFF;	
+		}
+	}
+}
+.button-sp, .button-sp:visited, .button-sp:focus {
+    border: none;
+    background-color: #fdb913;
+    color: #181A1C;
+	display: inline-block;
+    border-radius: 20px;
+	padding: 10px 15px;
+	font-size: 15px;
+}
+.buttonPay{
+	padding:7px;
+	margin:0 10px;
+	border-radius: 5px;
+	border:2px solid #ccc;
+	background-color: #ccc;
+	box-shadow: inset 0px 0px 5px #ccc;
+	-moz-box-shadow: inset 0px 0px 5px #ccc;
+	-webkit-box-shadow: inset 0px 0px 5px #ccc;
+	font-weight: bold;
+	font-size: 16px;
+	color: #000;
+	
+}
+.buttonPay:hover{
+	background-color: #fdb913;
+	border:2px solid #fdb913;
+	box-shadow: inset 0px 0px 5px #fdb913;
+	-moz-box-shadow: inset 0px 0px 5px #fdb913;
+	-webkit-box-shadow: inset 0px 0px 5px #fdb913;
+}
+.button-sp:hover, .button-sp:active {
+    background-color:#000;
+    color:#FFF;
+}
+.button-sp:disabled{
+    background-color:#ccc;
+    color:#FFF;
+	cursor: no-drop;
+	opacity: 0.4;
+	pointer-events: none;
+}
+label.checkbox{
+	
+}
+#menu_alcos{
+	min-height:95px;
+	background:@naranja;
+	.navbar-header{
+		.navbar-brand{
+			padding:5px;
+			img{
+				width:90px;
+			}
+		}
+	}
+	.navbar-nav{
+		margin-top:20px;
+		>li{
+			color: @naranja;
+			a{
+				text-decoration: none;
+				border-radius: 30px;
+				padding: 10px 15px 10px;
+				color:#fff;
+				border: 1px solid #FDB913;
+				font-size: 15px;
+				text-transform:uppercase;
+				vertical-align: middle;
+				background-color: #fdb913;
+			}
+			a:focus, a:hover{
+				border: 1px solid #fff;
+				background-color: #fff;
+				transition: border-color 1s ease;
+				color: #000;
+			}
+			a.active{
+				border: 1px solid #fff;
+				background-color: #fff;
+				transition: border-color 1s ease;
+				color: #000;
+			}
+			ul.dropdown-menu{
+				li{
+					a{
+						text-decoration: none;
+						border-radius: 0px;
+						padding: 5px 10px;
+						color:@naranja;
+						border: 0px solid #FDB913;
+						font-size: 15px;
+						text-transform:lowercase;
+						vertical-align: middle;
+						background-color: #fff;
+						font-weight:bold;
+					}
+					button{
+						padding: 5px 10px;
+						color:@naranja;
+						font-weight:bold;
+					}
+					a:first-letter,button:first-letter{
+						text-transform:uppercase;
+						
+					}
+				}
+			}
+		}
+		>li:hover{
+			>a{			
+				border: 1px solid #9f9c9c;
+				background-color: #fff;
+				border-radius: 25px;
+				transition: border-color 1s ease;
+			}
+		}
+		>li#promociones{
+			>a{
+				padding: 5px 10px 5px;
+			}
+		}
+		>li#button_dmc_cart{
+			>a{
+				padding: 5px 10px 5px;
+				.glyphicon-shopping-cart{
+					font-size:30px;
+				}
+				#qty-cart{
+					width: auto;
+					padding: 0px 4px;
+					/*background-color: #fff;*/
+					color: #000;
+					border-radius: 50%;
+					font-size: 10px;
+					display: block;
+					margin-top: -18px;
+					position: relative;
+					margin-left: 4px;
+					top: -12px;
+					text-align: center;
+					font-weight: bold;
+					/*border: 1px solid red;*/
+				}
+			}
+			>a:hover{
+				#qty-cart{
+					color:#fff;
+				}
+			}
+		}
+	}
+}
+#contentApp1{
+	h1{
+		color: #337ab7;
+		font-weight: 700;
+	}
+}

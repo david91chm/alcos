@@ -1,0 +1,1 @@
+<div>{{naturalcos}}</div>

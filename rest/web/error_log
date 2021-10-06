@@ -1,0 +1,1636 @@
+[19-Jun-2018 13:06:29 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => '_ga=GA1.2.551820866.1528898396; _csrf=d81175464788b10a4e5efc4e47db08be7d2a8e79a27c6bdd3b6d5d1b343ea79fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22GZZcR3VGY7917esWM85kAnFvkcSGl-GY%22%3B%7D; __tawkuuid=e::alcosapp.conectica.bo::DLS/8TfeFO37RhHqeY6f6w1H+VACy7xZFHTEpGX596zUlKbbT89FSfDSm/3hBk5r::2; Web-site=a9bb344c247081661388cad7140d47e7; _csrf-frontend=83a93c7b1368692ad50491c0decabd69f0e0fcb5e8414248f0f817e12ee40f98a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22S-HUCglhnLkaDAuU2gDV5q7vHVKp3eIS%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylGJWynncUADwpPh8oAAAEO',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '25756',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylGJWynncUADwpPh8oAAAEO',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529431589.63671398162841796875,
+    'REQUEST_TIME' => 1529431589,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:07:20 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_ga=GA1.2.551820866.1528898396; _csrf=d81175464788b10a4e5efc4e47db08be7d2a8e79a27c6bdd3b6d5d1b343ea79fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22GZZcR3VGY7917esWM85kAnFvkcSGl-GY%22%3B%7D; __tawkuuid=e::alcosapp.conectica.bo::DLS/8TfeFO37RhHqeY6f6w1H+VACy7xZFHTEpGX596zUlKbbT89FSfDSm/3hBk5r::2; Web-site=a9bb344c247081661388cad7140d47e7; _csrf-frontend=83a93c7b1368692ad50491c0decabd69f0e0fcb5e8414248f0f817e12ee40f98a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22S-HUCglhnLkaDAuU2gDV5q7vHVKp3eIS%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylGWGynncUADwpPiG0AAAD-',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '27034',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylGWGynncUADwpPiG0AAAD-',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529431640.25205707550048828125,
+    'REQUEST_TIME' => 1529431640,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:07:33 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_ga=GA1.2.551820866.1528898396; _csrf=d81175464788b10a4e5efc4e47db08be7d2a8e79a27c6bdd3b6d5d1b343ea79fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22GZZcR3VGY7917esWM85kAnFvkcSGl-GY%22%3B%7D; __tawkuuid=e::alcosapp.conectica.bo::DLS/8TfeFO37RhHqeY6f6w1H+VACy7xZFHTEpGX596zUlKbbT89FSfDSm/3hBk5r::2; Web-site=a9bb344c247081661388cad7140d47e7; _csrf-frontend=83a93c7b1368692ad50491c0decabd69f0e0fcb5e8414248f0f817e12ee40f98a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22S-HUCglhnLkaDAuU2gDV5q7vHVKp3eIS%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylGZWynncUADwpOhIYAAAAW',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '27372',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylGZWynncUADwpOhIYAAAAW',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529431653.6664440631866455078125,
+    'REQUEST_TIME' => 1529431653,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:07:45 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '42da5a63-a34c-c34f-f95d-e17798b9eda8',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylGcWynncUADwpPiL8AAAEb',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '27610',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylGcWynncUADwpPiL8AAAEb',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529431665.79405307769775390625,
+    'REQUEST_TIME' => 1529431665,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:07:57 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_ga=GA1.2.551820866.1528898396; _csrf=d81175464788b10a4e5efc4e47db08be7d2a8e79a27c6bdd3b6d5d1b343ea79fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22GZZcR3VGY7917esWM85kAnFvkcSGl-GY%22%3B%7D; __tawkuuid=e::alcosapp.conectica.bo::DLS/8TfeFO37RhHqeY6f6w1H+VACy7xZFHTEpGX596zUlKbbT89FSfDSm/3hBk5r::2; Web-site=a9bb344c247081661388cad7140d47e7; _csrf-frontend=83a93c7b1368692ad50491c0decabd69f0e0fcb5e8414248f0f817e12ee40f98a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22S-HUCglhnLkaDAuU2gDV5q7vHVKp3eIS%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylGfWynncUADwpOhNMAAAAo',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '27822',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylGfWynncUADwpOhNMAAAAo',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529431677.18521595001220703125,
+    'REQUEST_TIME' => 1529431677,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:13:30 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_ga=GA1.2.551820866.1528898396; _csrf=d81175464788b10a4e5efc4e47db08be7d2a8e79a27c6bdd3b6d5d1b343ea79fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22GZZcR3VGY7917esWM85kAnFvkcSGl-GY%22%3B%7D; __tawkuuid=e::alcosapp.conectica.bo::DLS/8TfeFO37RhHqeY6f6w1H+VACy7xZFHTEpGX596zUlKbbT89FSfDSm/3hBk5r::2; Web-site=a9bb344c247081661388cad7140d47e7; _csrf-frontend=83a93c7b1368692ad50491c0decabd69f0e0fcb5e8414248f0f817e12ee40f98a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22S-HUCglhnLkaDAuU2gDV5q7vHVKp3eIS%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylHymynncUADwpOiaQAAAAp',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '36854',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylHymynncUADwpOiaQAAAAp',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529432010.7936708927154541015625,
+    'REQUEST_TIME' => 1529432010,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:16:27 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/al2/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/al2/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/al2',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => '_ga=GA1.2.551820866.1528898396; _csrf=d81175464788b10a4e5efc4e47db08be7d2a8e79a27c6bdd3b6d5d1b343ea79fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22GZZcR3VGY7917esWM85kAnFvkcSGl-GY%22%3B%7D; __tawkuuid=e::alcosapp.conectica.bo::DLS/8TfeFO37RhHqeY6f6w1H+VACy7xZFHTEpGX596zUlKbbT89FSfDSm/3hBk5r::2; Web-site=a9bb344c247081661388cad7140d47e7; _csrf-frontend=83a93c7b1368692ad50491c0decabd69f0e0fcb5e8414248f0f817e12ee40f98a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22S-HUCglhnLkaDAuU2gDV5q7vHVKp3eIS%22%3B%7D; TawkConnectionTime=0; app-admin=ad98d6ceb4750aff92149888cede20b7; _csrf-backend=af0002c8b2c12fe6c420e70e2d1071fec42b0bfb260ef35cf08afc43f28993a7a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22tz_CRV0ZenFPkIr2BQnV9xfpCL6EZLCr%22%3B%7D',
+    'HTTP_HOST' => 'alcosapp.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylIe2ynncUADwr3ogMAAACP',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '41620',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/al2/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosapp.conectica.bo',
+    'SERVER_NAME' => 'alcosapp.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosapp.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylIe2ynncUADwr3ogMAAACP',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529432187.4757559299468994140625,
+    'REQUEST_TIME' => 1529432187,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:50:58 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => '__tawkuuid=e::alcos.conectica.bo::Xhb87YmLYFEfCLVSIDfR0Me+un5oZhYc6cVp8Omme6V0sV3fPbIPSAYpZD/Z+8N6::2; _ga=GA1.2.551820866.1528898396; Web-site=93da290ef483f631b1a21822e9433659; _csrf-frontend=63750f6529641d477e3a4d4e8d13fbb8a08c76ec2ebb1bf56e8d4ec87432d9dba%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22rOKHCoH1EpbwkOzVCeoItDjMFd6KO8rB%22%3B%7D; app-admin=ceacef2526729887270d44e02b35d248; _csrf-backend=c5ad2b240c929da67381fd57b53a3c806f080d30f9358cca7dc43343e6ad50b1a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22a64brepta1tIub5HMEWGkR8WzxS3Vf_x%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylQkmynncUAD2F4e4EAAACU',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '45211',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylQkmynncUAD2F4e4EAAACU',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529434258.4883220195770263671875,
+    'REQUEST_TIME' => 1529434258,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 13:55:06 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '__tawkuuid=e::alcos.conectica.bo::Xhb87YmLYFEfCLVSIDfR0Me+un5oZhYc6cVp8Omme6V0sV3fPbIPSAYpZD/Z+8N6::2; _ga=GA1.2.551820866.1528898396; Web-site=93da290ef483f631b1a21822e9433659; _csrf-frontend=63750f6529641d477e3a4d4e8d13fbb8a08c76ec2ebb1bf56e8d4ec87432d9dba%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22rOKHCoH1EpbwkOzVCeoItDjMFd6KO8rB%22%3B%7D; app-admin=ceacef2526729887270d44e02b35d248; _csrf-backend=c5ad2b240c929da67381fd57b53a3c806f080d30f9358cca7dc43343e6ad50b1a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22a64brepta1tIub5HMEWGkR8WzxS3Vf_x%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.239.42',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylRimynncUAD2F4gWwAAACk',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.239.42',
+    'REMOTE_PORT' => '52457',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylRimynncUAD2F4gWwAAACk',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529434506.2234790325164794921875,
+    'REQUEST_TIME' => 1529434506,
+    'argv' => [],
+    'argc' => 0,
+]
+[19-Jun-2018 14:02:37 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => 'Web-site=02cba056ebc4d1e654ba61adbe655a11; _csrf-frontend=b0ab63b9bf39fc7ff42b4d4412900ea6b9f71d0608aa3829aab09bdd47d10d20a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22Q6pLr5DPehXCtnThhAVlsd3XqJ6wyhxg%22%3B%7D; __tawkuuid=e::alcos.conectica.bo::KMkB6Qz72NdRkNf9A4j6G1y5oEV2ssu2GGV7OXicHvHqNFcYM0gg7+bQEBNJauQu::2; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '181.188.176.218',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'WylTTWynncUAD4YzP8oAAAAe',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '181.188.176.218',
+    'REMOTE_PORT' => '14530',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'WylTTWynncUAD4YzP8oAAAAe',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1529434957.4149711132049560546875,
+    'REQUEST_TIME' => 1529434957,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Jun-2018 18:55:30 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request "produtoslist".' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php:537
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('produtoslist', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip,deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'en,es-ES;q=0.9,es;q=0.8,fr;q=0.7',
+    'HTTP_COOKIE' => '__tawkuuid=e::alcos.conectica.bo::irXIZRw4PT/+LuPA681wH/GGatxKMuNCOKL3Y+9+RAEzImCLUSvL8+V+XIL1b3fr::2; Web-site=1d5c0b0a36d3adda3dae57bef03b7336; _csrf-frontend=f468d81574d24a45d9e04f995543b4293683e33f995e73e0161d79b5fa38d347a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22W2U5ZgZ5kS66lQOFx32X41TYIUH6ViuA%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_FORWARDED' => 'for=181.115.131.61',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_SAVE_DATA' => 'on',
+    'HTTP_SCHEME' => 'http',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Linux; Android 5.0; ASUS_Z00AD Build/LRX21V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Mobile Safari/537.36',
+    'HTTP_VIA' => '1.1 Chrome-Compression-Proxy',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '66.249.85.26',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'Wy2McmynncUAAJfd@mEAAAC1',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'Wy2McmynncUAAJfd@mEAAAC1',
+    'REDIRECT_URL' => '/rest/web//produtoslist',
+    'REMOTE_ADDR' => '66.249.85.26',
+    'REMOTE_PORT' => '44236',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/produtoslist',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'Wy2McmynncUAAJfd@mEAAAC1',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1529711730.236607074737548828125,
+    'REQUEST_TIME' => 1529711730,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Jun-2018 18:55:31 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request "produtoslist".' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php:537
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('produtoslist', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'en,es-ES;q=0.9,es;q=0.8,fr;q=0.7',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_COOKIE' => '__tawkuuid=e::alcos.conectica.bo::irXIZRw4PT/+LuPA681wH/GGatxKMuNCOKL3Y+9+RAEzImCLUSvL8+V+XIL1b3fr::2; Web-site=1d5c0b0a36d3adda3dae57bef03b7336; _csrf-frontend=f468d81574d24a45d9e04f995543b4293683e33f995e73e0161d79b5fa38d347a%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22W2U5ZgZ5kS66lQOFx32X41TYIUH6ViuA%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_PRAGMA' => 'no-cache',
+    'HTTP_SAVE_DATA' => 'on',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Linux; Android 5.0; ASUS_Z00AD Build/LRX21V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Mobile Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '181.115.131.61',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'Wy2McmynncUAAJfd@nsAAACb',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'Wy2McmynncUAAJfd@nsAAACb',
+    'REDIRECT_URL' => '/rest/web//produtoslist',
+    'REMOTE_ADDR' => '181.115.131.61',
+    'REMOTE_PORT' => '44344',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/produtoslist',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'Wy2McmynncUAAJfd@nsAAACb',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1529711730.9882800579071044921875,
+    'REQUEST_TIME' => 1529711730,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 15:52:05 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '997d3602-b837-958f-a5bf-85b7d9666faf',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '181.188.177.197',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c1dGynncUACjGpOJoAAAB6',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c1dGynncUACjGpOJoAAAB6',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '181.188.177.197',
+    'REMOTE_PORT' => '37248',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c1dGynncUACjGpOJoAAAB6',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539125.024178028106689453125,
+    'REQUEST_TIME' => 1534539125,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 15:54:27 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '7378872f-da3a-f842-c4f4-fd5996c32704',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c2AmynncUACjGpOuoAAACf',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c2AmynncUACjGpOuoAAACf',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '41222',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c2AmynncUACjGpOuoAAACf',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539266.995129108428955078125,
+    'REQUEST_TIME' => 1534539266,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 15:57:50 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => 'a2ddaf21-7e93-ad58-4093-87ca9ab86c4a',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c2zmynncUACkODeD8AAADx',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c2zmynncUACkODeD8AAADx',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '48134',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c2zmynncUACkODeD8AAADx',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539470.8047859668731689453125,
+    'REQUEST_TIME' => 1534539470,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 15:58:02 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '72138b21-3c23-de91-8c4b-f51be2153307',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c22mynncUACkH0VyAAAAA9',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c22mynncUACkH0VyAAAAA9',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '48398',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c22mynncUACkH0VyAAAAA9',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539482.2231910228729248046875,
+    'REQUEST_TIME' => 1534539482,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 15:58:55 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => 'ab9ec7d3-80d6-4019-97a4-e70de504038f',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c3D2ynncUACkH0WHMAAAAF',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c3D2ynncUACkH0WHMAAAAF',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '49876',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c3D2ynncUACkH0WHMAAAAF',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539535.34058094024658203125,
+    'REQUEST_TIME' => 1534539535,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 15:59:47 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[17-Aug-2018 16:01:44 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[17-Aug-2018 16:03:39 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_LAT' => '234324',
+    'HTTP_LNG' => '3232432432',
+    'HTTP_POSTMAN_TOKEN' => '31a70a2f-0820-401a-739e-e686a3a72007',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c4K2ynncUAClydQckAAACW',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c4K2ynncUAClydQckAAACW',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '57656',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c4K2ynncUAClydQckAAACW',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539819.7187449932098388671875,
+    'REQUEST_TIME' => 1534539819,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 16:04:26 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_LAT' => '234324',
+    'HTTP_LNG' => '3232432432',
+    'HTTP_POSTMAN_TOKEN' => 'd083ff8b-c78a-dabb-a7c9-d59a6d462e9f',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c4WmynncUACkODf54AAAEQ',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c4WmynncUACkODf54AAAEQ',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '58982',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c4WmynncUACkODf54AAAEQ',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539866.6746070384979248046875,
+    'REQUEST_TIME' => 1534539866,
+    'argv' => [],
+    'argc' => 0,
+]
+[17-Aug-2018 16:04:29 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request: mapa/index' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('mapa/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcos/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcos',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_HOST' => 'alcos.conectica.bo',
+    'HTTP_LAT' => '234324',
+    'HTTP_LNG' => '3232432432',
+    'HTTP_POSTMAN_TOKEN' => 'f46c4092-18c7-4bf7-e327-654965aeb981',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '190.181.32.182',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W3c4XGynncUAClydQqkAAACs',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W3c4XGynncUAClydQqkAAACs',
+    'REDIRECT_URL' => '/rest/web//mapa',
+    'REMOTE_ADDR' => '190.181.32.182',
+    'REMOTE_PORT' => '59100',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/mapa',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcos/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcos.conectica.bo',
+    'SERVER_NAME' => 'alcos.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcos.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W3c4XGynncUAClydQqkAAACs',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1534539869.043654918670654296875,
+    'REQUEST_TIME' => 1534539869,
+    'argv' => [],
+    'argc' => 0,
+]
+[20-Aug-2018 10:40:15 America/Chicago] PHP Parse error:  syntax error, unexpected '}' in /home4/v4y5s7t9/public_html/paginasweb/alcos/rest/controllers/AccessController.php on line 38
+[22-Nov-2018 14:05:18 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => '__tawkuuid=e::alcosx.conectica.bo::Zp8QnFSTr3VXaSwNHKWXOn+jTjCQEy+Vf53MTfPrfZ3kT/u7a8r8GWPx0Bwaf22A::2; _csrf-frontend=deb84fc2afc93c6fdbec445ea2ba10d30eafefaf42bf56995f00d514769a719ca%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22ESoXFwhRJ89NJGwEMikpf9Taw8m2q1H7%22%3B%7D; Web-site=62cfb981e76db0d13b1ebdde7a24618d; app-admin=02f16d9e51428a0a287c2fff06f65cbd; _csrf-backend=965c727101ceb5efd38d8e97fe6d7d0ef7b661d9aa870fbfe569a927a8612b05a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22l56glCkYkhGBbewnKGUVjHY5_pplkvDs%22%3B%7D; TawkConnectionTime=0',
+    'HTTP_HOST' => 'alcosx.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.226.10',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W-cL-WynncUAAGCzh5EAAAEA',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '186.121.226.10',
+    'REMOTE_PORT' => '16581',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosx.conectica.bo',
+    'SERVER_NAME' => 'alcosx.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosx.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W-cL-WynncUAAGCzh5EAAAEA',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1542917117.7858169078826904296875,
+    'REQUEST_TIME' => 1542917117,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Nov-2018 14:07:35 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[22-Nov-2018 14:08:48 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[22-Nov-2018 14:09:57 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[22-Nov-2018 14:10:05 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[22-Nov-2018 14:10:12 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[22-Nov-2018 14:31:38 America/Chicago] PHP Warning:  Uncaught exception 'yii\base\ErrorException' with message 'Object of class backend\modules\user\models\User could not be converted to string' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php:44
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php(44): yii\base\ErrorHandler->handleError(4096, 'Object of class...', '/home4/v4y5s7t9...', 44, Array)
+#1 [internal function]: rest\controllers\CuentasController->actionCreate()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/InlineAction.php(57): call_user_func_array(Array, Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\InlineAction->runWithParams(Array)
+#4 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('create', Array)
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Application.php(103): yii\base\M in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php on line 44
+[22-Nov-2018 14:31:38 America/Chicago] PHP Fatal error:  Object of class backend\models\Producto could not be converted to string in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php on line 44
+[22-Nov-2018 15:18:40 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php on line 41.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php on line 41.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTENT_LENGTH' => '523',
+    'CONTENT_TYPE' => 'multipart/form-data; boundary=--------------------------983544782073859932773748',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_COOKIE' => 'Web-site=280696d6ea18ccdb03e43772b825f190; _csrf-frontend=a71d9d37f23c263c45bf545cb39e0d1c09edde275fda6de9b5dc24152632d53ea%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22SeuLNL0iaEPddJX0-jm_gKBrmhykNT-B%22%3B%7D',
+    'HTTP_HOST' => 'alcosx.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '377718ac-789e-4363-9d95-3f74f72779b5',
+    'HTTP_USER_AGENT' => 'PostmanRuntime/7.4.0',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.226.10',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W-cdMGynncUAATgcH0YAAACj',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W-cdMGynncUAATgcH0YAAACj',
+    'REDIRECT_URL' => '/rest/web//cuentas',
+    'REMOTE_ADDR' => '186.121.226.10',
+    'REMOTE_PORT' => '29820',
+    'REQUEST_METHOD' => 'POST',
+    'REQUEST_URI' => '/rest/cuentas',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosx.conectica.bo',
+    'SERVER_NAME' => 'alcosx.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosx.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W-cdMGynncUAATgcH0YAAACj',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1542921520.888000011444091796875,
+    'REQUEST_TIME' => 1542921520,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Nov-2018 15:19:19 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php on line 41.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/CuentasController.php on line 41.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTENT_LENGTH' => '523',
+    'CONTENT_TYPE' => 'multipart/form-data; boundary=--------------------------674946057836241827014122',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_COOKIE' => 'Web-site=280696d6ea18ccdb03e43772b825f190; _csrf-frontend=a71d9d37f23c263c45bf545cb39e0d1c09edde275fda6de9b5dc24152632d53ea%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22SeuLNL0iaEPddJX0-jm_gKBrmhykNT-B%22%3B%7D',
+    'HTTP_HOST' => 'alcosx.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '512c5362-ca92-4b52-98ba-e9a782bdb98d',
+    'HTTP_USER_AGENT' => 'PostmanRuntime/7.4.0',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.226.10',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W-cdV2ynncUAAUO0GNkAAAEq',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W-cdV2ynncUAAUO0GNkAAAEq',
+    'REDIRECT_URL' => '/rest/web//cuentas',
+    'REMOTE_ADDR' => '186.121.226.10',
+    'REMOTE_PORT' => '30318',
+    'REQUEST_METHOD' => 'POST',
+    'REQUEST_URI' => '/rest/cuentas',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosx.conectica.bo',
+    'SERVER_NAME' => 'alcosx.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosx.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W-cdV2ynncUAAUO0GNkAAAEq',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1542921559.500812053680419921875,
+    'REQUEST_TIME' => 1542921559,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Nov-2018 15:50:29 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request "pedidosapp".' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Module.php:537
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('pedidosapp', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_COOKIE' => 'Web-site=280696d6ea18ccdb03e43772b825f190; _csrf-frontend=a71d9d37f23c263c45bf545cb39e0d1c09edde275fda6de9b5dc24152632d53ea%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22SeuLNL0iaEPddJX0-jm_gKBrmhykNT-B%22%3B%7D',
+    'HTTP_HOST' => 'alcosx.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => 'cf504c9c-f72a-4c9e-b8fa-7a9cb337a3f6',
+    'HTTP_USER_AGENT' => 'PostmanRuntime/7.4.0',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.226.10',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W-ckpGynncUAAXRdm70AAAAl',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W-ckpGynncUAAXRdm70AAAAl',
+    'REDIRECT_URL' => '/rest/web//pedidosapp',
+    'REMOTE_ADDR' => '186.121.226.10',
+    'REMOTE_PORT' => '11807',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/pedidosapp',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosx.conectica.bo',
+    'SERVER_NAME' => 'alcosx.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosx.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W-ckpGynncUAAXRdm70AAAAl',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1542923429.0818669795989990234375,
+    'REQUEST_TIME' => 1542923429,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Nov-2018 15:51:34 America/Chicago] An Error occurred while handling another error:
+exception 'yii\base\ViewNotFoundException' with message 'The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/views/site/error.php' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(rest\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(rest\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+exception 'yii\base\InvalidRouteException' with message 'Unable to resolve the request "pedidosapp".' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Module.php:537
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('pedidosapp', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next exception 'yii\web\NotFoundHttpException' with message 'Página no encontrada.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_COOKIE' => 'Web-site=280696d6ea18ccdb03e43772b825f190; _csrf-frontend=a71d9d37f23c263c45bf545cb39e0d1c09edde275fda6de9b5dc24152632d53ea%3A2%3A%7Bi%3A0%3Bs%3A14%3A%22_csrf-frontend%22%3Bi%3A1%3Bs%3A32%3A%22SeuLNL0iaEPddJX0-jm_gKBrmhykNT-B%22%3B%7D',
+    'HTTP_HOST' => 'alcosx.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '545dd7bd-f4a7-4956-b3c1-e49f89660cce',
+    'HTTP_USER_AGENT' => 'PostmanRuntime/7.4.0',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '186.121.226.10',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'W-ck5WynncUAAXRdnLwAAAAM',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W-ck5WynncUAAXRdnLwAAAAM',
+    'REDIRECT_URL' => '/rest/web//pedidosapp',
+    'REMOTE_ADDR' => '186.121.226.10',
+    'REMOTE_PORT' => '13047',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/pedidosapp',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosx.conectica.bo',
+    'SERVER_NAME' => 'alcosx.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosx.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W-ck5WynncUAAXRdnLwAAAAM',
+    'PHP_SELF' => '/rest/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1542923494.17609405517578125,
+    'REQUEST_TIME' => 1542923494,
+    'argv' => [],
+    'argc' => 0,
+]
+[22-Nov-2018 15:53:02 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[22-Nov-2018 15:55:39 America/Chicago] PHP Deprecated:  Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+[23-Nov-2018 09:49:26 America/Chicago] An Error occurred while handling another error:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/ErrorHandler.php(135): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\HeadersAlreadySentException))
+#3 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\HeadersAlreadySentException))
+#4 {main}
+Previous exception:
+exception 'yii\web\HeadersAlreadySentException' with message 'Headers already sent in /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/controllers/SiteController.php on line 55.' in /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php:366
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/web/Response.php(339): yii\web\Response->sendHeaders()
+#1 /home4/v4y5s7t9/public_html/paginasweb/alcosx/vendor/yiisoft/yii2/base/Application.php(392): yii\web\Response->send()
+#2 /home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php(19): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_HOST' => 'alcosx.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'HTTP_X_REAL_IP' => '181.188.177.22',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/home4/v4y5s7t9',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'W-ghhWynncUADLix664AAAAD',
+    'REDIRECT_URL' => '/rest/',
+    'REMOTE_ADDR' => '181.188.177.22',
+    'REMOTE_PORT' => '59730',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_URI' => '/rest/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/alcosx/rest/web/index.php',
+    'SCRIPT_NAME' => '/rest/web//index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@alcosx.conectica.bo',
+    'SERVER_NAME' => 'alcosx.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at alcosx.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'W-ghhWynncUADLix664AAAAD',
+    'PHP_SELF' => '/rest/web//index.php',
+    'REQUEST_TIME_FLOAT' => 1542988165.8716480731964111328125,
+    'REQUEST_TIME' => 1542988165,
+    'argv' => [],
+    'argc' => 0,
+]

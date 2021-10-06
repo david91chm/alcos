@@ -1,0 +1,16 @@
+RewriteEngine on
+
+# prevent directory listing
+Options -Indexes
+IndexIgnore */*
+
+# follow symbolic links
+Options FollowSymlinks
+RewriteEngine on
+# without trailing slash
+#RewriteRule ^admin(/.+)?$ backend/web/$1 [L,PT]
+# with trailing slash 
+RewriteRule ^admin(.+)?$ backend/web/$1 [L,PT]
+RewriteRule ^api/(.+)?$ api/web/$1 [L,PT]
+RewriteRule ^middleware/(.+)?$ middleware/web/$1 [L,PT]
+RewriteRule ^(.+)?$ frontend/web/$1 [L,PT]

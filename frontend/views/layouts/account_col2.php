@@ -33,10 +33,12 @@ $this->beginContent('@app/views/layouts/webmain.php');
 				</div>-->
 				<ul class="list-group">
 					<li class="list-group-item"><?= Html::a("<i class='fa fa-user'></i>&nbsp;&nbsp; Perfil", ["/account/perfil"], []) ?></li>
+					<li class="list-group-item"><?= Html::a("<i class='fa fa-money'></i>&nbsp;&nbsp; ALCOCA$"."H", ['alcocash'], []) ?></li>
 					<li class="list-group-item"><?= Html::a("<i class='fa fa-shopping-cart'></i>&nbsp;&nbsp; Mis pedidos", ["/account/cart"], []) ?></li>
 				  	<li class="list-group-item"><?= Html::a("<i class='fa fa-list-alt'></i>&nbsp;&nbsp; Historial de pedidos", ["/account/pedidos"], []) ?></li>
 				  	<li class="list-group-item"><?= Html::a("<i class='fa fa-file-text-o'></i>&nbsp;&nbsp; Mis facturas", ["/account/saldodeudor"], []) ?></li>
-				 	<li class="list-group-item"><?= Html::a("<i class='fa fa-money'></i>&nbsp;&nbsp; Historial de pagos", ["/account/pagos"], []) ?></li>
+				 	<li class="list-group-item"><?= Html::a("<i class=\"fa fa-credit-card-alt\" aria-hidden=\"true\"></i>
+&nbsp;&nbsp; Historial de pagos", ["/account/pagos"], []) ?></li>
 				 	<!--<a href="<?= Url::to(['/']) ?>">Consultas</a><br/>
 				 	<a href="<?= Url::to(['/account/creditodisp']) ?>">Crédito</a>-->
 					<li class="list-group-item"><?= Html::a('<i class="fa fa-key"></i>&nbsp;&nbsp; Cambiar contraseña', ['change-password']) ?></li>

@@ -496,6 +496,20 @@ class AccountController extends Controller {
 			'dataProvider' => $dataProvider
 		] );
 	}
+
+	public function actionAlcocash() {
+		$user = $this->user;
+		$searchModel = new \backend\models\search\PedidoSearch ();
+		$dataProvider = $searchModel->search ( Yii::$app->request->queryParams );
+		$dataProvider->query->andWhere ( [ 
+			'alcos_pedido.usuario_id' => $user->idu,
+		] );
+		$dataProvider->query->andWhere(['<','alcos_pedido.id', 1]);
+		return $this->render ( 'alcocash', [ 
+			'searchModel' => $searchModel,
+			'dataProvider' => $dataProvider
+		] );
+	}
 	
 	public function actionDetallepedido($id) {
 		$user = $this->user;

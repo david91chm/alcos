@@ -46,9 +46,10 @@ $this->registerJs(
 			}
 		});
 	});
-$( document ).on("click", "#btn_importmed", function(e){
+	
+	$( document ).on("click", "#btn_importpersonal", function(e){
 		$("#window_modal").dialog({
-			//title:"Activar Usuario",
+			//title:"Activar Personal",
 			width:400,
 			height:300,
 			modal:true,
@@ -57,6 +58,18 @@ $( document ).on("click", "#btn_importmed", function(e){
 			}
 		});
 	});
+	
+    $( document ).on("click", "#btn_importmed", function(e){
+            $("#window_modal").dialog({
+                //title:"Activar Usuario",
+                width:400,
+                height:300,
+                modal:true,
+                open:function(){
+                    $(".ui-dialog-titlebar").hide();
+                }
+            });
+        });
 	        /*$( document ).on("mouseover", ".glyphicon-info-sign", function(){
 $(this).tooltip({
 	show: { effect: "blind", duration: 800 }
@@ -86,6 +99,7 @@ $this->params['breadcrumbs'][] = $this->title;
             <?php //Html::a('Importar usuario desde SAI', ['/site/loadusers'], ['class' => 'btn btn-success']) ?>
             <?= Html::a('Importar Clientes', ['/user/usuario/loadclients'], ['class' => 'btn btn-success', 'id'=>'btn_import']) ?>
             <?= Html::a('Importar Médicos', ['/user/usuario/loadmedicos'], ['class' => 'btn btn-success', 'id'=>'btn_importmed']) ?>
+            <?= Html::a('Sincronizar Personal', ['/user/usuario/loadpersonal'], ['class' => 'btn btn-success', 'id'=>'btn_importpersonal']) ?>
         </p>
 	</div>
 </div>
